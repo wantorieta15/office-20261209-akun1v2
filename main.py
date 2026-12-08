@@ -3,8 +3,8 @@ import os
 ENTRY = (
     "My manager said my review was "
     "'exceeds expectations.' "
-    "Then she gave me the same raise as Gary, "
-    "who spent March Googling his own name."
+    "She gave me the same raise as Gary, "
+    "who spent all of March Googling his own name."
 )
 
 
